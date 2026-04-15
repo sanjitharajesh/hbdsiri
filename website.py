@@ -632,7 +632,7 @@ HTML = r"""<!DOCTYPE html>
     ============================================================ */
     .gallery-flip-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 1.4rem;
     }
     .gallery-card {
