@@ -1,0 +1,3 @@
+[build]
+command = "python3 scripts/export_index.py"
+publish = "."
